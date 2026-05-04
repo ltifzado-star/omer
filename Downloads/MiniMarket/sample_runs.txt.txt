@@ -1,0 +1,4 @@
+1. Giriş: student1 / 123 (Uğurlu)
+2. Kateqoriya: Geyimler seçildi.
+3. Mehsul: T-Shirt elave edildi.
+4. Checkout: Alış uğurla başa çatdı.
